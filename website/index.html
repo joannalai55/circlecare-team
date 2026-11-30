@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CircleCare — PetBO</title>
+<meta name="description" content="CircleCare 打造 PetBO，協助飼主記錄毛孩的日常變化，並轉化成獸醫看得懂的病程資訊。" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<nav class="site-nav" id="siteNav">
+  <a href="#home" class="brand"><img class="brand-mark" src="assets/petbo-logo.png" alt="" aria-hidden="true" />CircleCare</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+  <div class="nav-links" id="navLinks">
+    <button data-target="home" class="active">首頁</button>
+    <button data-target="product">我們的產品</button>
+    <button data-target="about">關於我們</button>
+  </div>
+</nav>
+
+<section id="home">
+  <div class="section-inner hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">CircleCare</span>
+      <h1>把飼主的在乎，<br/>翻譯成醫療看得懂的語言。</h1>
+      <p class="lead">
+        讓動物被正確地對待，陪飼主成為更好的照顧者。
+      </p>
+      <p style="font-size:0.92rem;color:var(--color-text-soft);margin-top:-14px;">Help pets get better care by helping people care for pets better.</p>
+      <p>
+        根據我們對 131 位飼主的問卷調查，81% 的飼主在最近一次看診中，無法精準回答獸醫的提問，或被追問到答不出細節。
+        資訊分散在手機相簿、LINE 對話與記憶裡，關鍵的早期徵兆，就在家裡與診間之間流失了。
+        CircleCare 想補上這個缺口：讓問題被更早發現，也讓獸醫每次看診，都能從真實的病程脈絡開始，而不是從頭釐清。
+      </p>
+      <div class="hero-ctas">
+        <button class="cta-pill" data-target="product">看看 PetBO 怎麼幫忙 →</button>
+        <a class="cta-pill ghost" href="mailto:Circlecare365@gmail.com">聯絡我們</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><strong>81%</strong><span>無法精準回答獸醫的提問*</span></div>
+        <div class="hero-stat"><strong>76%</strong><span>從未系統整理毛孩的健康紀錄*</span></div>
+        <div class="hero-stat"><strong>2</strong><span>臨床與學術合作夥伴</span></div>
+      </div>
+      <p class="stat-source">*根據 131 位飼主問卷調查（2026 年、便利抽樣，主要透過慢性病／高齡毛孩照顧者社群招募，非母體代表樣本）</p>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-visual-inner">
+        <img src="assets/petbo-logo.png" alt="PetBO" style="width:88px;height:88px;border-radius:50%;box-shadow:0 0 0 4px var(--color-card);" />
+        <p style="margin-top:18px;font-weight:600;color:var(--color-text);">PetBO</p>
+        <p style="margin-top:4px;">把毛孩的日常，整理成醫師看得懂的病程。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-hint"><span></span>Scroll</div>
+</section>
+
+<section id="product">
+  <div class="section-inner">
+    <div class="product-head">
+      <span class="eyebrow">我們的產品</span>
+      <h2>認識 PetBO</h2>
+      <p class="lead" style="font-weight:600;color:var(--color-text);">PetBO｜寵物居家病程整理與看診準備</p>
+      <p>
+        PetBO 是 CircleCare 推出的 AI 居家照護夥伴，把飼主本來就會留意的小細節，轉化成結構化、獸醫看得懂的健康時間線——
+        讓看診之間不再漏接重要訊息，每次回診都有真實脈絡可循，不用再從一片空白開始。
+      </p>
+      <p style="font-size:0.88rem;color:var(--color-text-soft);">PetBO is CircleCare's AI-assisted companion for everyday pet care, turning what owners already notice at home into a vet-ready health timeline.</p>
+      <p style="font-size:0.82rem;color:var(--color-text-soft);">功能畫面直接取自現有原型（petbo.pulsecode.work）。</p>
+    </div>
+
+    <div class="product-showcase">
+      <div class="phone-mock">
+        <div class="phone-mock-screen"><img src="assets/petbo-app-home.png" alt="PetBO app home screen" style="width:100%;height:100%;object-fit:cover;border-radius:28px;" /></div>
+      </div>
+      <ul class="feature-list">
+        <li>
+          <span class="feature-icon">📝</span>
+          <div>
+            <h3>記下發生的事 <span style="font-weight:500;color:var(--color-text-soft);font-size:0.85rem;">Record what happened</span></h3>
+            <p>隨手用口語、照片或影片記錄異狀；系統主動以獸醫思維追問關鍵細節，在第一現場精準補齊症狀缺漏。</p>
+          </div>
+        </li>
+        <li>
+          <span class="feature-icon">🩺</span>
+          <div>
+            <h3>30s 門診前結構化摘要 <span style="font-weight:500;color:var(--color-text-soft);font-size:0.85rem;">30-second visit-ready summary</span></h3>
+            <p>看診前輸入主要問題，30 秒自動撈取關聯病程與用藥，轉化為獸醫一眼看懂的 SOAP-S 臨床摘要與 PDF。</p>
+          </div>
+        </li>
+        <li>
+          <span class="feature-icon">⏱️</span>
+          <div>
+            <h3>一路發生的事 <span style="font-weight:500;color:var(--color-text-soft);font-size:0.85rem;">The full timeline</span></h3>
+            <p>症狀、用藥、飲食變化與體重量測全景串聯；嚴格錨定真實發生時間，一眼看清毛孩的生活與健康因果脈絡。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="pillar-grid">
+      <div class="pillar-card">
+        <span class="emoji">🏠</span>
+        <h3>給飼主</h3>
+        <p>兩次回診之間，不再擔心漏掉毛孩重要的徵兆。</p>
+      </div>
+      <div class="pillar-card">
+        <span class="emoji">🏥</span>
+        <h3>給獸醫</h3>
+        <p>每次問診都有真實病程可查，減少猜測，判斷更快也更有把握。</p>
+      </div>
+      <div class="pillar-card">
+        <span class="emoji">🔬</span>
+        <h3>貼近臨床打造</h3>
+        <p>與執業獸醫師、獸醫學院共同開發，不是憑空想像。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="section-inner">
+    <div class="about-head">
+      <span class="eyebrow">關於我們</span>
+      <h2>CircleCare 的夥伴們</h2>
+      <p style="font-size:0.9rem;color:var(--color-text-soft);margin-top:-8px;">The people behind CircleCare</p>
+    </div>
+
+    <div class="about-columns">
+      <div>
+        <span class="group-label core">👥 核心成員 Core Team</span>
+        <div class="core-team">
+          <div class="member-card">
+            <div class="member-photo"><img src="assets/hongziyuan.png" alt="洪子媛" /></div>
+            <h3>洪子媛</h3>
+            <div class="member-role">CEO</div>
+            <p class="member-bio">台大獸醫系＆創新系 五年級。多間獸醫院所、寵物科技新創實習經驗。</p>
+            <div class="tag-row"><span>#臨床邏輯設計</span><span>#產品迭代</span><span>#使用者訪談</span></div>
+          </div>
+          <div class="member-card">
+            <div class="member-photo"><img src="assets/laipinxuan.png" alt="賴品璇" /></div>
+            <h3>賴品璇</h3>
+            <div class="member-role">COO</div>
+            <p class="member-bio">台大會計系 五年級。曾於電商、管顧、快消品產業實習生。</p>
+            <div class="tag-row"><span>#商業策略擬定</span><span>#財務預估</span><span>#業務開發</span><span>#行銷</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <span class="group-label support">🤝 外部支持 External Support</span>
+        <div class="support-panel">
+          <div class="support-card">
+            <div class="support-photo"><img src="assets/lelevet-logo.png" alt="樂樂醫院" /></div>
+            <div>
+              <h4>樂樂醫院 / 臨床合作</h4>
+              <p>提供院內相關資料・臨床落地測試</p>
+            </div>
+          </div>
+          <div class="support-card">
+            <div class="support-photo"><img src="assets/ntu-vet-logo.png" alt="台大獸醫院" /></div>
+            <div>
+              <h4>台大獸醫院 / 指導</h4>
+              <p>創業資源媒合・策略支持夥伴</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-footer">
+      <h2>想與我們合作嗎？</h2>
+      <div class="contact-row">
+        <a class="cta-pill" href="mailto:Circlecare365@gmail.com">寫信給我們</a>
+        <a class="cta-pill ghost" href="#home">回到頂端</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  © 2026 CircleCare · PetBO — 用心守護每一個毛孩與愛牠的你。
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
