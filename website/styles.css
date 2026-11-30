@@ -101,18 +101,9 @@ a {
   width: 34px;
   height: 34px;
   border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%, var(--color-gold), var(--color-primary) 75%);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.brand-mark::after {
-  content: "";
-  width: 20px;
-  height: 20px;
-  border-radius: 50%;
-  background: var(--color-bg);
+  object-fit: cover;
+  background: var(--color-card);
+  box-shadow: 0 0 0 2px var(--color-line);
 }
 
 .nav-links {
