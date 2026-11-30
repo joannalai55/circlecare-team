@@ -192,6 +192,13 @@ p {
   color: var(--color-text-soft);
 }
 
+.stat-source {
+  font-size: 0.75rem;
+  color: var(--color-text-soft);
+  margin-top: 4px;
+  max-width: 480px;
+}
+
 .draft-tag {
   display: inline-block;
   font-size: 0.72rem;
