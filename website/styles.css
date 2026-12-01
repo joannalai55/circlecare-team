@@ -450,8 +450,8 @@ p {
 }
 
 .iphone-screen img {
-  width: 95%;
-  height: 95%;
+  width: 84%;
+  height: 84%;
   object-fit: contain;
   object-position: top center;
   display: block;
