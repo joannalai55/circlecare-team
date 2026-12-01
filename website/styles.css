@@ -424,9 +424,11 @@ p {
 /* 寫實的 iPhone 外框：鈦金屬邊框、Dynamic Island、側邊按鈕 */
 .iphone-frame {
   position: relative;
-  aspect-ratio: 751 / 1405;
+  /* 外框比例已經換算過：扣掉邊框厚度後，螢幕區域會貼近截圖本身的長寬比（約 0.536），
+     不再是細長的「真實 iPhone」比例，這樣畫面才不會留一堆黑邊 */
+  aspect-ratio: 554 / 1000;
   background: linear-gradient(155deg, #4a4a4d 0%, #222224 18%, #0c0c0d 55%, #1c1c1e 100%);
-  border-radius: 15% / 6.8%;
+  border-radius: 15% / 5.6%;
   padding: 3.6%;
   box-shadow:
     0 30px 60px -20px rgba(28, 20, 14, 0.45),
@@ -448,8 +450,8 @@ p {
 }
 
 .iphone-screen img {
-  width: 82%;
-  height: 82%;
+  width: 95%;
+  height: 95%;
   object-fit: contain;
   object-position: top center;
   display: block;
