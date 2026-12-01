@@ -13,55 +13,73 @@
 <body>
 
 <nav class="site-nav" id="siteNav">
-  <a href="#home" class="brand"><img class="brand-mark" src="assets/petbo-logo.png" alt="" aria-hidden="true" />CircleCare</a>
+  <a href="#home" class="brand"><img class="brand-mark" src="assets/circlecare-icon.png" alt="" aria-hidden="true" />CircleCare</a>
   <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
   <div class="nav-links" id="navLinks">
     <button data-target="home" class="active">首頁</button>
-    <button data-target="product">我們的產品</button>
+    <button data-target="product">產品</button>
     <button data-target="about">關於我們</button>
   </div>
 </nav>
 
+<!-- ============================================================
+     【首頁】區塊 — 要改標題、文字、按鈕，都在這一段裡找
+     ============================================================ -->
 <section id="home">
   <div class="section-inner hero-grid">
     <div class="hero-copy">
+
+      <!-- 小標籤（CircleCare 字樣） -->
       <span class="eyebrow">CircleCare</span>
+
+      <!-- 主標題：想換掉最大那行字，改這裡。<br/> 是換行的意思，不要刪掉 -->
       <h1>把飼主的在乎，<br/>翻譯成醫療看得懂的語言。</h1>
+
+      <!-- 標語（中文） -->
       <p class="lead">
         讓動物被正確地對待，陪飼主成為更好的照顧者。
       </p>
+      <!-- 標語（英文翻譯，比較小字） -->
       <p style="font-size:0.92rem;color:var(--color-text-soft);margin-top:-14px;">Help pets get better care by helping people care for pets better.</p>
+
+      <!-- 問題描述段落 -->
       <p>
         根據我們對 131 位飼主的問卷調查，81% 的飼主在最近一次看診中，無法精準回答獸醫的提問，或被追問到答不出細節。
         資訊分散在手機相簿、LINE 對話與記憶裡，關鍵的早期徵兆，就在家裡與診間之間流失了。
         CircleCare 想補上這個缺口：讓問題被更早發現，也讓獸醫每次看診，都能從真實的病程脈絡開始，而不是從頭釐清。
       </p>
+
+      <!-- 兩個按鈕：文字在 > 和 < 中間；聯絡我們的 email 在 mailto: 後面 -->
       <div class="hero-ctas">
         <button class="cta-pill" data-target="product">看看 PetBO 怎麼幫忙 →</button>
         <a class="cta-pill ghost" href="mailto:Circlecare365@gmail.com">聯絡我們</a>
       </div>
-      <div class="hero-stats">
-        <div class="hero-stat"><strong>81%</strong><span>無法精準回答獸醫的提問*</span></div>
-        <div class="hero-stat"><strong>76%</strong><span>從未系統整理毛孩的健康紀錄*</span></div>
-        <div class="hero-stat"><strong>2</strong><span>臨床與學術合作夥伴</span></div>
-      </div>
-      <p class="stat-source">*根據 131 位飼主問卷調查（2026 年、便利抽樣，主要透過慢性病／高齡毛孩照顧者社群招募，非母體代表樣本）</p>
     </div>
+
+    <!-- 右側的照片（毛孩與飼主） -->
     <div class="hero-visual">
-      <div class="hero-visual-inner">
-        <img src="assets/petbo-logo.png" alt="PetBO" style="width:88px;height:88px;border-radius:50%;box-shadow:0 0 0 4px var(--color-card);" />
-        <p style="margin-top:18px;font-weight:600;color:var(--color-text);">PetBO</p>
-        <p style="margin-top:4px;">把毛孩的日常，整理成醫師看得懂的病程。</p>
-      </div>
+      <img class="hero-visual-photo" src="assets/hero-dog.jpg" alt="飼主輕撫毛孩，毛孩開心吐舌的親密畫面" />
     </div>
   </div>
 
-  <div class="scroll-hint"><span></span>Scroll</div>
+  <!-- 三個數字統計，橫跨整個頁面寬度：strong 標籤裡是數字，span 標籤裡是說明文字 -->
+  <div class="stats-band reveal">
+    <div class="hero-stats">
+      <div class="hero-stat"><strong>81%</strong><span>無法精準回答獸醫的提問*</span></div>
+      <div class="hero-stat"><strong>76%</strong><span>從未系統整理毛孩的健康紀錄*</span></div>
+      <div class="hero-stat"><strong>2</strong><span>臨床與學術合作夥伴</span></div>
+    </div>
+    <!-- 統計數字的資料來源說明（小字） -->
+    <p class="stat-source">*根據 131 位飼主問卷調查抽樣顯示</p>
+  </div>
 </section>
 
+<!-- ============================================================
+     【我們的產品】區塊 — PetBO 介紹、三個功能卡片
+     ============================================================ -->
 <section id="product">
   <div class="section-inner">
-    <div class="product-head">
+    <div class="product-head reveal">
       <span class="eyebrow">我們的產品</span>
       <h2>認識 PetBO</h2>
       <p class="lead" style="font-weight:600;color:var(--color-text);">PetBO｜寵物居家病程整理與看診準備</p>
@@ -69,14 +87,13 @@
         PetBO 是 CircleCare 推出的 AI 居家照護夥伴，把飼主本來就會留意的小細節，轉化成結構化、獸醫看得懂的健康時間線——
         讓看診之間不再漏接重要訊息，每次回診都有真實脈絡可循，不用再從一片空白開始。
       </p>
-      <p style="font-size:0.88rem;color:var(--color-text-soft);">PetBO is CircleCare's AI-assisted companion for everyday pet care, turning what owners already notice at home into a vet-ready health timeline.</p>
-      <p style="font-size:0.82rem;color:var(--color-text-soft);">功能畫面直接取自現有原型（petbo.pulsecode.work）。</p>
     </div>
 
-    <div class="product-showcase">
+    <div class="product-showcase reveal">
       <div class="phone-mock">
         <div class="phone-mock-screen"><img src="assets/petbo-app-home.png" alt="PetBO app home screen" style="width:100%;height:100%;object-fit:cover;border-radius:28px;" /></div>
       </div>
+      <!-- 三個功能卡片，複製貼上同樣的格式就能改文字 -->
       <ul class="feature-list">
         <li>
           <span class="feature-icon">📝</span>
@@ -102,7 +119,7 @@
       </ul>
     </div>
 
-    <div class="pillar-grid">
+    <div class="pillar-grid reveal">
       <div class="pillar-card">
         <span class="emoji">🏠</span>
         <h3>給飼主</h3>
@@ -122,15 +139,19 @@
   </div>
 </section>
 
+<!-- ============================================================
+     【關於我們】區塊 — 團隊成員卡片、外部支持夥伴
+     ============================================================ -->
 <section id="about">
   <div class="section-inner">
-    <div class="about-head">
+    <div class="about-head reveal">
       <span class="eyebrow">關於我們</span>
       <h2>CircleCare 的夥伴們</h2>
       <p style="font-size:0.9rem;color:var(--color-text-soft);margin-top:-8px;">The people behind CircleCare</p>
     </div>
 
-    <div class="about-columns">
+    <div class="about-columns reveal">
+      <!-- 核心成員：換照片請到 assets/ 資料夾上傳同檔名的新圖片覆蓋，或改 src="assets/xxx.png" 指到新檔案 -->
       <div>
         <span class="group-label core">👥 核心成員 Core Team</span>
         <div class="core-team">
@@ -172,7 +193,7 @@
       </div>
     </div>
 
-    <div class="about-footer">
+    <div class="about-footer reveal">
       <h2>想與我們合作嗎？</h2>
       <div class="contact-row">
         <a class="cta-pill" href="mailto:Circlecare365@gmail.com">寫信給我們</a>
