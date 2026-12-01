@@ -56,4 +56,32 @@
     { threshold: 0.15, rootMargin: "0px 0px -10% 0px" }
   );
   revealEls.forEach((el) => revealObserver.observe(el));
+
+  // 產品迴圈的手機截圖：滑到畫面中央時放大，離開中央時縮小
+  const loopPhones = Array.from(document.querySelectorAll(".loop-phone"));
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (loopPhones.length && !prefersReducedMotion) {
+    let ticking = false;
+    const updateLoopScale = () => {
+      const vh = window.innerHeight;
+      loopPhones.forEach((el) => {
+        const rect = el.getBoundingClientRect();
+        const center = rect.top + rect.height / 2;
+        const distance = Math.abs(center - vh / 2);
+        const progress = Math.max(0, 1 - distance / (vh / 1.4));
+        const scale = 0.82 + progress * 0.24;
+        el.style.transform = `scale(${scale.toFixed(3)})`;
+      });
+      ticking = false;
+    };
+    const onScroll = () => {
+      if (!ticking) {
+        window.requestAnimationFrame(updateLoopScale);
+        ticking = true;
+      }
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    updateLoopScale();
+  }
 })();
