@@ -487,6 +487,60 @@ p {
   margin: 0 auto;
 }
 
+/* 開頭的大數字證明列，仿照參考圖：圖示用一條線連起來，下面放大數字 */
+.traction-highlights {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 56px;
+}
+
+.traction-highlights::before {
+  content: "";
+  position: absolute;
+  top: 26px;
+  left: 8%;
+  right: 8%;
+  height: 1px;
+  background: var(--color-line);
+  z-index: 0;
+}
+
+.highlight-stat {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+.highlight-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--color-card);
+  box-shadow: var(--shadow-soft);
+  font-size: 1.4rem;
+  margin-bottom: 16px;
+}
+
+.highlight-stat strong {
+  display: block;
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: clamp(2.2rem, 4vw, 2.8rem);
+  color: var(--color-primary-dark);
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+
+.highlight-stat span {
+  font-size: 0.92rem;
+  color: var(--color-text-soft);
+}
+
 .traction-stats {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -546,9 +600,6 @@ p {
 }
 
 .testimonial-card {
-  display: flex;
-  gap: 16px;
-  align-items: flex-start;
   background: var(--color-white);
   border-radius: var(--radius-md);
   padding: 22px 20px;
@@ -560,37 +611,42 @@ p {
   transform: translateY(-3px);
 }
 
-.testimonial-avatar {
-  flex: none;
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
-  background: linear-gradient(135deg, var(--color-gold), var(--color-primary));
-  color: #fff;
-  font-family: var(--font-head);
-  font-weight: 700;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
 .testimonial-quote {
   font-size: 0.95rem;
   color: var(--color-text);
-  margin: 0 0 10px;
+  margin: 0 0 16px;
   line-height: 1.6;
+}
+
+.testimonial-meta {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
 }
 
 .testimonial-name {
   font-size: 0.82rem;
   font-weight: 700;
   color: var(--color-primary-dark);
-  margin: 0;
+  text-align: right;
 }
 
-.testimonial-name span {
+.testimonial-role {
+  display: block;
   font-weight: 500;
   color: var(--color-text-soft);
+  font-size: 0.78rem;
+}
+
+.testimonial-icon {
+  flex: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--color-card);
+  padding: 7px;
+  object-fit: contain;
 }
 
 /* About */
@@ -804,9 +860,18 @@ p {
     grid-template-columns: 1fr;
   }
 
+  .traction-highlights,
   .traction-stats,
   .testimonial-grid {
     grid-template-columns: 1fr;
+  }
+
+  .traction-highlights {
+    gap: 36px;
+  }
+
+  .traction-highlights::before {
+    display: none;
   }
 
   .loop-arrow {
