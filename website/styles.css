@@ -1,10 +1,10 @@
 :root {
   /* Brand palette confirmed from CircleCare's own deck guideline slide */
-  --color-bg: #eee8da; /* Sand */
-  --color-bg-alt: #e4dcc8;
-  --color-card: #f8f3e8; /* Cream */
-  --color-card-alt: #f1ead9;
-  --color-line: #ddcfbb; /* Line */
+  --color-bg: #faf6ec; /* Sand — lightened for a softer, airier feel */
+  --color-bg-alt: #f2ead9;
+  --color-card: #fffdf8; /* Cream */
+  --color-card-alt: #f7f1e3;
+  --color-line: #e8ddc8; /* Line */
   --color-primary: #8f5030; /* Deep Rust */
   --color-primary-dark: #6f3d25;
   --color-accent: #a25b35; /* Rust */
@@ -455,9 +455,20 @@ p {
 }
 
 .pillar-card .emoji {
-  font-size: 2rem;
-  margin-bottom: 12px;
-  display: block;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 14px;
+  border-radius: 50%;
+  background: var(--color-card);
+  color: var(--color-primary);
+}
+
+.pillar-card .emoji svg {
+  width: 26px;
+  height: 26px;
 }
 
 .pillar-card h3 {
@@ -522,8 +533,14 @@ p {
   border-radius: 50%;
   background: var(--color-card);
   box-shadow: var(--shadow-soft);
+  color: var(--color-primary);
   font-size: 1.4rem;
   margin-bottom: 16px;
+}
+
+.highlight-icon svg {
+  width: 24px;
+  height: 24px;
 }
 
 .highlight-stat strong {
@@ -673,12 +690,18 @@ p {
   font-size: 1rem;
 }
 
+.group-label svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+
 .group-label.core {
-  background: linear-gradient(120deg, var(--color-gold), var(--color-primary));
+  background: var(--color-primary);
 }
 
 .group-label.support {
-  background: linear-gradient(120deg, var(--color-text-soft), var(--color-night));
+  background: var(--color-night);
 }
 
 .about-columns {
@@ -926,8 +949,13 @@ p {
     border: none;
     background: var(--color-white);
     box-shadow: var(--shadow-soft);
-    font-size: 1.1rem;
+    color: var(--color-primary-dark);
     cursor: pointer;
+  }
+
+  .nav-toggle svg {
+    width: 20px;
+    height: 20px;
   }
 
   section {
